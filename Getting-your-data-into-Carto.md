@@ -2,7 +2,7 @@
 
 Carto can import data via url, and github can generate such a url. Doing it this way means that as you add to your data via github, it will be automatically synced with Carto. Fantastic!
 
-1. Decide which file in Carto will be your primary data source for a layer in Carto. You can import more than one into Carto. Use github to keep your versions straight; so you might import the version of the file in the master branch, so that you can see the viable version of your data, and also the version in your personal branch, so you can see how data you're adding will effect the map, before you commit those changes to the master version.
+1. Decide which file in github will be your primary data source for a layer in Carto. You can import more than one into Carto. Use github to keep your versions straight; so you might import the version of the file in the master branch, so that you can see the viable version of your data, and also the version in your personal branch, so you can see how data you're adding will effect the map, before you commit those changes to the master version.
 
 2. View the file in github, and right-click on raw--->copy link address
 
