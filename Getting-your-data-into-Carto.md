@@ -12,6 +12,6 @@ Carto can import data via url, and github can generate such a url. Doing it this
 
 4. Paste the copied link address (URL) into the URL box, and hit sumbit:
 
-https://github.com/rteverson/fallofrome/blob/rteverson-patch-1/ImportDatacarto.jpeg
+![](https://raw.githubusercontent.com/rteverson/fallofrome/rteverson-patch-1/ImportDatacarto.jpeg)
 
 5. Carto will ask how often you want it to sync the data automatically. Choose a reasonable value. You can also manually ask Carto to sync, when you're working on your map.
