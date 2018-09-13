@@ -9,3 +9,5 @@ The details of the main mapping assignment can be found [here.](https://docs.goo
 [[Readings]]
 
 [[Slides and handouts]]
+
+[[Getting your data into Carto]]
