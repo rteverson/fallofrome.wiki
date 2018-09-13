@@ -7,3 +7,5 @@ The syllabus can be found [here.](https://docs.google.com/document/d/1DTuI0TzntJ
 The details of the main mapping assignment can be found [here.](https://docs.google.com/document/d/16b71UHb3DtQ7LWFcVOWai62V_LTwJWH_QQ2EHwz4NAU/edit?usp=sharing)
 
 [[Readings]]
+
+[[Slides and handouts]]
