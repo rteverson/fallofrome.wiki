@@ -8,7 +8,7 @@ Carto can import data via url, and github can generate such a url. Doing it this
 
 ![](https://github.com/rteverson/fallofrome/raw/rteverson-patch-1/ImportDatacarto.jpeg)
 
-3. Sign into Carto, and navigate to the add datasets page, as Shawn showed us.
+3. Sign into Carto, and navigate to the add datasets page, [as Shawn showed us](https://docs.google.com/presentation/d/1oy_C3s-rpcJDrh7RyMjS6AAXV21uOSNjAG1xdiDh74M/edit?usp=sharing)
 
 4. Paste the copied link address (URL) into the URL box, and hit sumbit:
 
