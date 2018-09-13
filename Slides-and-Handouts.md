@@ -1,4 +1,4 @@
-# # Slides and handouts
+# Slides and handouts
 
 ## Week 2
 ### Thursday
