@@ -6,7 +6,7 @@ Carto can import data via url, and github can generate such a url. Doing it this
 
 2. View the file in github, and right-click on raw--->copy link address
 
-![](https://github.com/rteverson/fallofrome/blob/rteverson-patch-1/Copylinkaddress.jpeg)
+![](https://github.com/rteverson/fallofrome/raw/rteverson-patch-1/ImportDatacarto.jpeg)
 
 3. Sign into Carto, and navigate to the add datasets page, as Shawn showed us.
 
