@@ -1,4 +1,4 @@
-**This is the way I'd like you to do it, please.**
+**This is the way I'd like us to try it, please.**
 
 Carto can import data via url, and github can generate such a url. Doing it this way means that as you add to your data via github, it will be automatically synced with Carto. Fantastic!
 
