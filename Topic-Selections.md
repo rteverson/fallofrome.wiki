@@ -8,3 +8,11 @@ E.g.
 * _Hoped for outcome:_ I’m hoping that I’ll be able to track how exposed populations in the West were to the imperial portrait as it appeared on coins. I expect that as the period goes on, larger numbers of people no longer saw the emperor’s face on coins, or if they did, it was of a long dead emperor, and not the current nominal ruler
 * _Stretch goal:_ Ideally I’d love to be able to map the quality of these portraits as well as simply their presence
 * _Main anticipated problem and response:_ There will be lots of coins to find and map. I may need to cut down the region I look at, or find a way to narrow down within gold coins.
+
+
+### Ariella Ibroci
+* _Topic:_ Religious Life
+* _Theme:_ Church building/architecture
+* _Hoped for outcome:_ I look to map the different styles of churches in the East and the varying materials used between regions. By studying the church architecture, I will get a better understanding of how Christianity and faith helped shape these specific regions. 
+* _Stretch goal:_ I would like to map the church style, the material(s) used, and whether the structure is still standing today.
+* _Main anticipated problem and response:_ There are a lot of different churches around the Eastern Mediterranean basin, so I may need to narrow the scope of my research to specific regions or sects. 
