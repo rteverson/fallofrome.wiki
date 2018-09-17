@@ -50,10 +50,10 @@ E.g.
 * _Main anticipated problem and response:_ I'm concerned at the varying types of sculptures which might make it difficult to draw one cohesive conclusion about
 
 
-Julia Boron
+**Julia Boron**
 
-Topic: City plans 
-Theme: How do the larger and more populated city plans differ from the smaller towns?
-Hoped for outcome: I'd like to see what types of buildings and plans would be seen among the different towns compared to their size, population, etc.
-Stretch goal: I'd hope that this could be a good comparison for how these cities operated.
-Main anticipated problem and response: I think it may be difficult to see varying public buildings other than baths, so my topic may need to be altered. 
+* Topic: City plans 
+* Theme: How do the larger and more populated city plans differ from the smaller towns?
+* Hoped for outcome: I'd like to see what types of buildings and plans would be seen among the different towns compared to their size, population, etc.
+* Stretch goal: I'd hope that this could be a good comparison for how these cities operated.
+* Main anticipated problem and response: I think it may be difficult to see varying public buildings other than baths, so my topic may need to be altered. 
