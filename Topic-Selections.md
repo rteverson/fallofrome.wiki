@@ -57,3 +57,10 @@ E.g.
 * Hoped for outcome: I'd like to see what types of buildings and plans would be seen among the different towns compared to their size, population, etc.
 * Stretch goal: I'd hope that this could be a good comparison for how these cities operated.
 * Main anticipated problem and response: I think it may be difficult to see varying public buildings other than baths, so my topic may need to be altered. 
+
+### Phoebe Ellman
+* _Topic:_ Religious Life
+* _Theme:_ Descriptions of religiously motivated violence against the Jews of the Roman Empire
+* _Hoped for outcome:_ I’m hoping to see what life for Roman Jews looked like as the empire "collapsed" and whether violence against them increased or decreased under certain emperors or barbarian rulers. 
+* _Stretch goal:_ I'd love to be able to see how the population spread out as Rome fell and whether the mentions of violence can also be used as a means of tracking where the Jewish populations fled to or remained in. 
+* _Main anticipated problem and response:_ There's often not a lot of information available on this topic and so I know I'll really have to work hard to find enough data. I also anticipate maybe needing to get more creative about my sources and really trying to dig through primary documents to find the information that I need. As part of this, I may expand some of my data points to include not just violence but the passage of discriminatory laws (as these can be used to indicate both the presence of the population but also of the level of tolerance at the time).
