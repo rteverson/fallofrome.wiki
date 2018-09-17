@@ -41,3 +41,11 @@ E.g.
 * _Stretch goal:_ Ideally I would love to see paintings that are somewhat intact today and where they were located.
 
 * _Main anticipated problem and response:_ I anticipate that I may not be able to find a large number of paintings to research and I may need to expand the areas I consider part of the empire.
+
+### Emma Kolakowski
+* _Topic:_ Sculpture
+* _Theme:_ Honorific Sculpture
+* _Hoped for outcome:_ I'm hoping to see where honorific sculptures were placed in relation to populations of people, cities, cultural activity and religious sites.
+* _Stretch goal:_ I'd like to be able to map the specific style of representation of the subject in relation to their popularity/art style of the time etc.
+* _Main anticipated problem and response:_ I'm concerned at the varying types of sculptures which might make it difficult to draw one cohesive conclusion about
+
