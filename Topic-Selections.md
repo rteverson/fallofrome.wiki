@@ -30,3 +30,14 @@ E.g.
 
 * _Main anticipated problem and response:_ Language changed throughout the hundreds of years we will be studying, so I may have to do additional research into dialects and etymology. 
 
+### Sabrina White
+
+* _Topic:_ Paintings
+
+* _Theme:_ What type of narratives are portrayed in wall paintings in homes?
+
+* _Hoped for outcome:_ I am hoping to find out what types of stories and figures were portrayed in wall paintings. I am hoping I will be able to see a shift in religious ideologies within the homes of Roman citizens.  
+
+* _Stretch goal:_ Ideally I would love to see paintings that are somewhat intact today and where they were located.
+
+* _Main anticipated problem and response:_ I anticipate that I may not be able to find a large number of paintings to research and I may need to expand the areas I consider part of the empire.
