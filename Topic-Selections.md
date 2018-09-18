@@ -73,7 +73,7 @@ E.g.
 * _Stretch goal:_ I'd love to be able to see how the population spread out as Rome fell and whether the mentions of violence/discrimination can also be used as a means of tracking where the Jewish populations fled to or remained in. 
 * _Main anticipated problem and response:_ There's often not a lot of information available on this topic and so I know I'll really have to work hard to find enough data. I also anticipate maybe needing to get more creative about my sources and really trying to dig through primary documents to find the information that I need. As part of this, I'd like to expand some of my data points to include not just violence but the passage of discriminatory laws (as these can be used to indicate both the presence of the population but also of the level of tolerance at the time).
 
-###Name: Felicity Richards
+### Name: Felicity Richards
 * _Topic:_ Christian Churches
 * _Theme:_ The locations of Churches and the meaning of those locations
 * _Hoped for outcome:_ I would like to hopefully compare the locations of the maps to wealth distribution through examining agriculture. By investigating the proximity of Christian churches to wealthy areas in addition to their spread across both the Eastern and the Western Empire I hope to understand the areas with the most churches and the reasons why. I am wondering if the areas populated by Roman Citizens versus those areas which were integrated into the Empire were more Christian. I would also take into account the churches which are still currently standing and those which are ruined. 
