@@ -58,6 +58,14 @@ E.g.
 * Stretch goal: I'd hope that this could be a good comparison for how these cities operated.
 * Main anticipated problem and response: I think it may be difficult to see varying public buildings other than baths, so my topic may need to be altered. 
 
+
+###Miles Farren
+* _Topic:_ City Plans
+* _Theme:_ How do cities adapt to a larger and larger population?
+* _Hoped for outcome:_ Larger populations require more housing, more refined infrastructure (hopefully), and more public projects to usher morale. My goal would be to track the change in cities as their populations grew towards the end of the Empire.
+* _Stretch goal:_ Ideally I'll include a sliding time scale that would track the growth of cities, including new buildings and infrastructure problems/solutions that address population growth.
+* _Main anticipated problem and response:_ Cities are large and complicated, so hopefully their adaptations to larger populations are more obvious than not. If they are, then the only solution is to do the work and better understand their intricacies. 
+
 ### Phoebe Ellman
 * _Topic:_ Religious Life
 * _Theme:_ Descriptions of religiously motivated violence against the Jews of the Roman Empire
