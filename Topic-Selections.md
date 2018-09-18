@@ -59,7 +59,7 @@ E.g.
 * Main anticipated problem and response: I think it may be difficult to see varying public buildings other than baths, so my topic may need to be altered. 
 
 
-###Miles Farren
+### Miles Farren
 * _Topic:_ City Plans
 * _Theme:_ How do cities adapt to a larger and larger population?
 * _Hoped for outcome:_ Larger populations require more housing, more refined infrastructure (hopefully), and more public projects to usher morale. My goal would be to track the change in cities as their populations grew towards the end of the Empire.
