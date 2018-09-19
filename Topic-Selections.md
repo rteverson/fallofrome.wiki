@@ -86,3 +86,15 @@ E.g.
 * _Hoped for outcome:_ I want to track three things on my map-Roman victories against barbarians, Roman losses against barbarians, and Roman battles against other Romans. I want to include multiple sets of data points corresponding to different eras. I want my map to show the correlation between Roman civil wars and Rome's inability to subjugate barbarian tribes, and how that correlation has played out across space in the Empire.
 * _Stretch goal:_ Perhaps my map might be able to speak to causation as well, but I'm not sure-my feeling is that Roman losses to barbarians contributed to Roman infighting, just as Roman infighting contributed to their inability to defend themselves from barbarians. I'm also curious to see how much Rome's defense from barbarians is related to civil war in other areas of the empire-does a civil war in Gaul affect Rome's ability to defend itself from the Huns in Illyria, for instance? In that way we might be able to see how united the Roman Empire truly was.
 * _Main anticipated problem and response:_ I fear it will be hard to distinguish Roman armies from barbarian ones, especially in the later period. For instance, one way to describe the Battle of Frigidus is as a battles between the forces of the Eastern emperor Theodosius against the forces of Western emperor Eugenius, but it seems just as valid to describe it as a battle between the Gothic Alaric (fighting on behalf of Theodosius) against the Frankish Argobast (fighting on behalf of Eugenius). I'm worried my map might not acknowledge the complicated nature of the politics of the region by dividing everyone into Romans and barbarians, and that as time went on the line separating those two identities was more cultural than political.
+
+**Name:** Simon Fedotov
+
+**Topic:** Sculpture
+
+**Theme:** Free-standing sculpture throughout the empire
+
+**Hoped for outcome:** I'd like to track the sculptures of different rulers as well as religious figures in the empire.
+
+**Stretch goal:** I want to map the presence of these sculptures and compare them with the places they were standing in/around with the final class map. 
+
+**Main anticipated problem and response:** Tracking the actual sculpture shouldn't be too much of a problem with enough sources, however, gathering relevant info for the spreadsheet might pose a problem.
