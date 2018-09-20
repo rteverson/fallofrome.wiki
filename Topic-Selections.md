@@ -98,3 +98,9 @@ E.g.
 **Stretch goal:** I want to map the presence of these sculptures and compare them with the places they were standing in/around with the final class map. 
 
 **Main anticipated problem and response:** Tracking the actual sculpture shouldn't be too much of a problem with enough sources, however, gathering relevant info for the spreadsheet might pose a problem.
+
+### Name: Katrina Arutunyan *_Topic:_ Jewelry
+*_Theme:_ The movement of wealth and dispersing of luxurious items during the “decline” of the empire
+*_Hoped for outcome:_ I’d like to be able to track the movement of jewelry and other luxurious possessions that may have been sold by or brought away with wealthy families, or taken as spoils during times and areas of crisis. I’m hoping that I’ll be able to find a pattern in where the items ended up, and why they were brought there. Were they brought to trade cities, or to cities where mostly other wealthy people lived? Were they bought by religious figures, and what was it that made them so special that, for example, the Pope wanted them?
+*_Stretch goal:_ Ideally I would like to be able to map how far these pieces moved, whether it was to the Vatican or to another city in the Roman Empire, and if their movement was interrupted/stopped, what by.
+*_Main anticipated problem and response:_ I anticipate that a lot of the items I will find will be part of a larger burial, or a larger purchase by religious institutions. Thus I’ll have to come up with my own approximate latitudes/longitudes by studying the histories of the individual items rather than the burial site itself.
