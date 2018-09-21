@@ -105,3 +105,11 @@ E.g.
 * _Hoped for outcome:_ I’d like to be able to track the movement of jewelry and other luxurious possessions that may have been sold by or brought away with wealthy families, or taken as spoils during times and areas of crisis. I’m hoping that I’ll be able to find a pattern in where the items ended up, and why they were brought there. Were they brought to trade cities, or to cities where mostly other wealthy people lived? Were they bought by religious figures, and what was it that made them so special that, for example, the Pope wanted them?
 * _Stretch goal:_ Ideally I would like to be able to map how far these pieces moved, whether it was to the Vatican or to another city in the Roman Empire, and if their movement was interrupted/stopped, what by.
 * _Main anticipated problem and response:_ I anticipate that a lot of the items I will find will be part of a larger burial, or a larger purchase by religious institutions. Thus I’ll have to come up with my own approximate latitudes/longitudes by studying the histories of the individual items rather than the burial site itself.
+
+### Honor Sargent 
+* _Topic:_ Art
+* _Theme:_ The decline of naturalism in favor of story line
+* _Hoped for outcome:_ I’m hoping that I’ll be able to clearly identify pieces that pinpoint when the emphasis on naturalism became less integral to the creative process.
+* _Stretch goal:_ I hope to be able to identify many pieces from years before the “decline” as well as pieces from long after the decline that help to support my point. 
+* _Main anticipated problem and response:_ There will be lots of pieces that prove my point wrong. 
+
