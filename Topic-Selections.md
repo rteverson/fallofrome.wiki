@@ -107,7 +107,7 @@ E.g.
 * _Main anticipated problem and response:_ I anticipate that a lot of the items I will find will be part of a larger burial, or a larger purchase by religious institutions. Thus I’ll have to come up with my own approximate latitudes/longitudes by studying the histories of the individual items rather than the burial site itself.
 
 ### Honor Sargent 
-* _Topic:_ Art
+* _Topic:_ Painting and Sculpture
 * _Theme:_ The decline of naturalism in favor of story line
 * _Hoped for outcome:_ I’m hoping that I’ll be able to clearly identify pieces that pinpoint when the emphasis on naturalism became less integral to the creative process.
 * _Stretch goal:_ I hope to be able to identify many pieces from years before the “decline” as well as pieces from long after the decline that help to support my point. 
