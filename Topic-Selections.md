@@ -113,3 +113,10 @@ E.g.
 * _Stretch goal:_ I hope to be able to identify many pieces from years before the “decline” as well as pieces from long after the decline that help to support my point. 
 * _Main anticipated problem and response:_ There will be lots of pieces that prove my point wrong. 
 
+### Katie Christ
+* _Topic:_ Luxury goods
+* _Theme:_ Did the very upper echelons of society lose their ability to commission fine goods? How did taste change?
+* _Hoped for Outcome:_ I’m hoping to track how fluctuation of wealth may have influenced change in taste among wealthy Romans and how this contributed to the greater Roman society.
+* _Stretch goal:_ I would like to find out what types of goods were most sought-after among the wealthy at different points in time in relation to fluctuations with the economy. I’d also like to rank the items I track based on level of cultural significance if possible.
+* _Main anticipated problem and response:_ I think that it might be difficult to track the purchases of the wealthy in order to determine what may have been popular or sought-after. I think I will also have choose only certain items to track.
+
