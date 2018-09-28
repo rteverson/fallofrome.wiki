@@ -8,7 +8,7 @@ In regular weeks, where we have two normal classes, you should be prepared for t
 |---|---|---|---|---|---|
 |9|Religion| Phoebe | Ariella| |
 | 10  | Church building  |  Felicity |Rebecca   |   |
-| 11  | Luxury goods  | katrina  |Emma   |  Katie |
+| 11  | Luxury goods  | Katrina  |Emma   |  Katie |
 | 12  | Portraiture  |  Honor | Sabrina  | Julia  |Seymon|
 | 13  | Ceramics  | Olivia  |   |   |
 | 14  | How the period changed  | Josh  | Miles  |   |
