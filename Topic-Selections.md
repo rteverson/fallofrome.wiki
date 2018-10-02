@@ -60,11 +60,11 @@ E.g.
 
 
 ### Miles Farren
-* _Topic:_ City Plans
-* _Theme:_ How do cities adapt to a larger and larger population?
-* _Hoped for outcome:_ Larger populations require more housing, more refined infrastructure (hopefully), and more public projects to usher morale. My goal would be to track the change in cities as their populations grew towards the end of the Empire.
-* _Stretch goal:_ Ideally I'll include a sliding time scale that would track the growth of cities, including new buildings and infrastructure problems/solutions that address population growth.
-* _Main anticipated problem and response:_ Cities are large and complicated, so hopefully their adaptations to larger populations are more obvious than not. If they are, then the only solution is to do the work and better understand their intricacies. 
+* _Topic:_ City Plans/Religious Life
+* _Theme:_ As the Roman Empire becomes increasingly Christian, how do domes go from civic/pagan buildings to Christian ones?
+* _Hoped for outcome:_ My goal is to track the changing religious and political themes of late antiquity through the construction of domes, and what those domes mean in relation to the larger architectural work that they are placed on.
+* _Stretch goal:_ Ideally I'll further understand the context of that dome within the city/town at the time of its construction, whether it is occupied by barbarians, Romans, etc.
+* _Main anticipated problem and response:_ My main problem will be determining the larger effect of the dome (ie. what it means to the city around it). By contextualizing the purpose of each dome and comparing them to the others throughout my studies, I should be able to at least hypothesize the larger implication of that dome (and subsequently, building) within the context of civic life.
 
 ### Phoebe Ellman
 * _Topic:_ Religious Life
