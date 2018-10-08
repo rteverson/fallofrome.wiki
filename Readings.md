@@ -11,5 +11,7 @@ optional, but strongly recommended, the first few pages of: Ward-Perkins, Bryan.
 * Bring to class photocopies of a map from each of these 2 books.
 * Experiment with Carto and google sheets
 
-
+**Week 6**
+* Harries, Jill, "Christianity and the city in Late Roman Gaul." in Rich ed. The City in Late Antiquity (London : Routledge, 1992), 77-98.
+* Kulikowski, Michael. "Archaeological and Historical Categories of Evidence in the Transition from the Ancient World to the Middle Ages," in Paradigms and Methods in Early Medieval Studies, ed. Celia Chazelle and Felice Lifshitz (New York: Palgrave Macmillan, 2007), pp. 171–184
 
