@@ -13,5 +13,5 @@ optional, but strongly recommended, the first few pages of: Ward-Perkins, Bryan.
 
 **Week 6**
 * [Harries, Jill](https://drive.google.com/open?id=1x3RFQ2JM5-KUctWykpJhkpirY2gRahrB), "Christianity and the city in Late Roman Gaul." in Rich ed. The City in Late Antiquity (London : Routledge, 1992), 77-98.
-* [Kulikowski, Michae](https://drive.google.com/file/d/1xEa_htbpV0SW9wHDJXFqA8_v7AIr9mCq/view?usp=sharing). "Archaeological and Historical Categories of Evidence in the Transition from the Ancient World to the Middle Ages," in Paradigms and Methods in Early Medieval Studies, ed. Celia Chazelle and Felice Lifshitz (New York: Palgrave Macmillan, 2007), pp. 171–184
+* [Kulikowski, Michael](https://drive.google.com/file/d/1xEa_htbpV0SW9wHDJXFqA8_v7AIr9mCq/view?usp=sharing). "Archaeological and Historical Categories of Evidence in the Transition from the Ancient World to the Middle Ages," in Paradigms and Methods in Early Medieval Studies, ed. Celia Chazelle and Felice Lifshitz (New York: Palgrave Macmillan, 2007), pp. 171–184
 
