@@ -1,4 +1,5 @@
 # Slides and handouts
+[All the artworks we've seen so far](https://docs.google.com/presentation/d/15FFPYD2reBYbw7DvmOMqK9zqYRla7GvfV_ERcDFFkcQ/edit?usp=sharing)
 
 ## Week 2
 ### Thursday
