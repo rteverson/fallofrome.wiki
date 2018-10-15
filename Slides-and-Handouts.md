@@ -12,3 +12,22 @@
 ### Thursday
 * [Thursday slides (Shawn Hill)](https://docs.google.com/presentation/d/1oy_C3s-rpcJDrh7RyMjS6AAXV21uOSNjAG1xdiDh74M/edit?usp=sharing )
 * [Thursday handout](https://drive.google.com/open?id=1AoBwewoQUf0v-gc4-XLo5u3XlFw0uxQ4)
+
+## Week 4
+* [Monday handout](https://drive.google.com/open?id=1Gg4MW_Pl05-O0JBJGo9JzkZFMTsiuKmo)
+* [Thursday handout](https://drive.google.com/open?id=1GWDDsjbZVGqlWpg6-v7SIM5vvz7l_n9d)
+
+## Week 5
+* [Monday handout](https://drive.google.com/open?id=1GJIDWmh30t3evz8ifDkP9m7uGOTj9m8H)
+* [Thursday handout](https://drive.google.com/open?id=1GIbW6rOl2wZVP4rD9in9dN6nRRiMtX1B)
+
+## Week 6
+* [Monday handout](https://drive.google.com/open?id=1GG0C-8gVB0XpXu0HzC2zJjp7nBXiRxdb)
+* [Monday's Cassiodorus](https://drive.google.com/open?id=1GHU-xFefT2tOFDnjHPSBgWqsX6X_d9Tb)
+* [Thursday handout](https://drive.google.com/open?id=1GG0C-8gVB0XpXu0HzC2zJjp7nBXiRxdb)
+
+## Week 7
+* [Thursday handout](https://drive.google.com/open?id=1GDEn0W_WQJk3eQ0PHW2wrcSpSXGdSHFH)
+
+## Week 8
+* [Monday midterm practice](https://drive.google.com/open?id=1GCRRUdJRPkGscUmqy9bhFx3ka_BB1tCT)
