@@ -19,16 +19,17 @@ optional, but strongly recommended, the first few pages of: Ward-Perkins, Bryan.
  
 
 [Brunner, Karl](https://drive.google.com/open?id=17VhkMQQoJ7C2R0jPdTSQFrcqEY8dbZuI).  "Continuity and Discontinuity of Roman Agricultural Knowledge in the Early Middle Ages."  In Del Sweeney, ed., Agriculture in the Middle Ages - Technology, Practice, and Representation (Philadelphia:  University of Pennsylvania Press, 1995), 21-40.  			
-Ward-Perkins, Bryan. The fall of Rome and the end of civilization. (Oxford: Oxford University Press, 2005) 139–148
+
+[Ward-Perkins, Bryan](https://drive.google.com/open?id=17jukEArbC1peGP8qXdjZQJEw3_rASx96). The fall of Rome and the end of civilization. (Oxford: Oxford University Press, 2005) 139–148
 
 **Week 9**
 		
 
-Assignments for this week:	
+	
 Brown, Peter.  The world of Late Antiquity AD 150–750. (Library of World Civilizations. London: Thames and Hudson, 1971), 115–135.
 Brown, Peter. “Relics and Social Status in the Age of Gregory of Tours,” in idem. Society and the Holy in Late Antiquity (Berkeley: University of California Press, 1982) 222–251.
 
- Optional Brown, Peter. "introduction" in idem. Society and the Holy in Late Antiquity (Berkeley: University of California Press, 1982) 3–21
+_Optional_ Brown, Peter. "introduction" in idem. Society and the Holy in Late Antiquity (Berkeley: University of California Press, 1982) 3–21
 
 			
 **Week 10**
@@ -46,8 +47,7 @@ Leader-Newby, Ruth E, Introduction in, Silver and society in Late Antiquity: Fun
 
 **Week 12**
 
-
-- Elsner, Jaś, “Late Antique art: The problem of the concept and the cumulative aesthetic.” in Approaching Late Antiquity: The transformation from early to late empire. Edited by Simon Swain and Mark Edwards (Oxford: Oxford Univ. Press, 2004), 271–309.
+Elsner, Jaś, “Late Antique art: The problem of the concept and the cumulative aesthetic.” in Approaching Late Antiquity: The transformation from early to late empire. Edited by Simon Swain and Mark Edwards (Oxford: Oxford Univ. Press, 2004), 271–309.
 
 
 **Week 13**
@@ -59,13 +59,11 @@ Arthur, Paul. 2007. “Form, function and technology in pottery production from 
 
 
 Assignments for this week: 
-Read Peter Brown, “Mohammed and Charlemagne by Henri Pirenne,” review, Daedalus, Vol. 103, No. 1: Twentieth-Century Classics Revisited (Winter, 1974), pp. 25–33
-Barnish, S. J. B.  "The Transformation of Classical Cities and the Pirenne Debate."  Journal of Roman Archaeology 2 (1989):  385-400
-Please make an appointment with one of the Carto experts to discuss your project.
+[Peter Brown](https://drive.google.com/open?id=17aoPyLbL2QycGo04XjhmgKaTO2r034Qc), “Mohammed and Charlemagne by Henri Pirenne,” review, Daedalus, Vol. 103, No. 1: Twentieth-Century Classics Revisited (Winter, 1974), pp. 25–33
+[Barnish, S. J. B.](https://drive.google.com/open?id=17bwf_ZTtXiyAWZwgPrc6W_7xRPwEvP_j) "The Transformation of Classical Cities and the Pirenne Debate."  Journal of Roman Archaeology 2 (1989):  385-400
 
 
-December
-Week 15, M 3 Th 6 Can we get to why this period changed? Summing up II.
+**Week 15**
 
 Read Mitchell, Stephen. A history of the later Roman Empire, AD 284–641: The transformation of the ancient world. (Oxford: Blackwell, 2007), 465–492
 
