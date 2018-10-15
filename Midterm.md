@@ -9,3 +9,4 @@ Part III (30 minutes) You will be asked an essay question (from a choice of 3) a
 
 
 [All the artworks we've seen so far](https://docs.google.com/presentation/d/15FFPYD2reBYbw7DvmOMqK9zqYRla7GvfV_ERcDFFkcQ/edit?usp=sharing)
+[The maps we've discussed in class](https://docs.google.com/presentation/d/1B-eqyb3ujPvaqEkQf7u76UOHdM_bNb9xp9HijNMaols/edit?usp=sharing)
