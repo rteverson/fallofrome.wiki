@@ -18,52 +18,50 @@ optional, but strongly recommended, the first few pages of: Ward-Perkins, Bryan.
 **Week 8**
  
 
-[Brunner, Karl](https://drive.google.com/open?id=17VhkMQQoJ7C2R0jPdTSQFrcqEY8dbZuI).  "Continuity and Discontinuity of Roman Agricultural Knowledge in the Early Middle Ages."  In Del Sweeney, ed., Agriculture in the Middle Ages - Technology, Practice, and Representation (Philadelphia:  University of Pennsylvania Press, 1995), 21-40.  			
+*[Brunner, Karl](https://drive.google.com/open?id=17VhkMQQoJ7C2R0jPdTSQFrcqEY8dbZuI).  "Continuity and Discontinuity of Roman Agricultural Knowledge in the Early Middle Ages."  In Del Sweeney, ed., Agriculture in the Middle Ages - Technology, Practice, and Representation (Philadelphia:  University of Pennsylvania Press, 1995), 21-40.  			
 
-[Ward-Perkins, Bryan](https://drive.google.com/open?id=17jukEArbC1peGP8qXdjZQJEw3_rASx96). The fall of Rome and the end of civilization. (Oxford: Oxford University Press, 2005) 139–148
+*[Ward-Perkins, Bryan](https://drive.google.com/open?id=17jukEArbC1peGP8qXdjZQJEw3_rASx96). The fall of Rome and the end of civilization. (Oxford: Oxford University Press, 2005) 139–148
 
 **Week 9**
 		
 
 	
-Brown, Peter.  The world of Late Antiquity AD 150–750. (Library of World Civilizations. London: Thames and Hudson, 1971), 115–135.
-Brown, Peter. “Relics and Social Status in the Age of Gregory of Tours,” in idem. Society and the Holy in Late Antiquity (Berkeley: University of California Press, 1982) 222–251.
+*Brown, Peter.  The world of Late Antiquity AD 150–750. (Library of World Civilizations. London: Thames and Hudson, 1971), 115–135.
+*Brown, Peter. “Relics and Social Status in the Age of Gregory of Tours,” in idem. Society and the Holy in Late Antiquity (Berkeley: University of California Press, 1982) 222–251.
 
-_Optional_ Brown, Peter. "introduction" in idem. Society and the Holy in Late Antiquity (Berkeley: University of California Press, 1982) 3–21
+*_Optional_ Brown, Peter. "introduction" in idem. Society and the Holy in Late Antiquity (Berkeley: University of California Press, 1982) 3–21
 
 			
 **Week 10**
 
-[Bowes, Kim](https://drive.google.com/open?id=16y1W0-IaOI_ecvhFz-gsFRotyuA7B9xk), “Early Christian archaeology: A state of the field.” Religion Compass 2.4 (2008): 575–619.
+*[Bowes, Kim](https://drive.google.com/open?id=16y1W0-IaOI_ecvhFz-gsFRotyuA7B9xk), “Early Christian archaeology: A state of the field.” Religion Compass 2.4 (2008): 575–619.
 
 
 **Week 11**
 
-	
-Assignments for this week: 
-[Kim Bowes](https://drive.google.com/open?id=16zwuDrj78muf04OpIFAU71y0c5AlQo3n), “Ivory Lists: Consular diptychs, Christiana appropriation and polemics of time in Late Antiquity” Art History 24.3 (June 2001):338--357
 
-Leader-Newby, Ruth E, Introduction in, Silver and society in Late Antiquity: Functions and meanings of silver plate in the fourth to seventh centuries. (Aldershot, UK: Ashgate, 2004), 1–10 
+*[Kim Bowes](https://drive.google.com/open?id=16zwuDrj78muf04OpIFAU71y0c5AlQo3n), “Ivory Lists: Consular diptychs, Christiana appropriation and polemics of time in Late Antiquity” Art History 24.3 (June 2001):338--357
+
+*Leader-Newby, Ruth E, Introduction in, Silver and society in Late Antiquity: Functions and meanings of silver plate in the fourth to seventh centuries. (Aldershot, UK: Ashgate, 2004), 1–10 
 
 **Week 12**
 
-Elsner, Jaś, “Late Antique art: The problem of the concept and the cumulative aesthetic.” in Approaching Late Antiquity: The transformation from early to late empire. Edited by Simon Swain and Mark Edwards (Oxford: Oxford Univ. Press, 2004), 271–309.
+*Elsner, Jaś, “Late Antique art: The problem of the concept and the cumulative aesthetic.” in Approaching Late Antiquity: The transformation from early to late empire. Edited by Simon Swain and Mark Edwards (Oxford: Oxford Univ. Press, 2004), 271–309.
 
 
 **Week 13**
 
-Arthur, Paul. 2007. “Form, function and technology in pottery production from Late Antiquity to the early Middle Ages,” in Technology in transition, A.D. 300–650. Edited by Luke Lavan, Enrico Zanini, and Alexander Sarantis  (Late Antique Archaeology 4. Leiden, The Netherlands: Brill.) 159–186.
+*Arthur, Paul. 2007. “Form, function and technology in pottery production from Late Antiquity to the early Middle Ages,” in Technology in transition, A.D. 300–650. Edited by Luke Lavan, Enrico Zanini, and Alexander Sarantis  (Late Antique Archaeology 4. Leiden, The Netherlands: Brill.) 159–186.
 
 
 **Week 14**
 
 
-Assignments for this week: 
-[Peter Brown](https://drive.google.com/open?id=17aoPyLbL2QycGo04XjhmgKaTO2r034Qc), “Mohammed and Charlemagne by Henri Pirenne,” review, Daedalus, Vol. 103, No. 1: Twentieth-Century Classics Revisited (Winter, 1974), pp. 25–33
-[Barnish, S. J. B.](https://drive.google.com/open?id=17bwf_ZTtXiyAWZwgPrc6W_7xRPwEvP_j) "The Transformation of Classical Cities and the Pirenne Debate."  Journal of Roman Archaeology 2 (1989):  385-400
+*[Peter Brown](https://drive.google.com/open?id=17aoPyLbL2QycGo04XjhmgKaTO2r034Qc), “Mohammed and Charlemagne by Henri Pirenne,” review, Daedalus, Vol. 103, No. 1: Twentieth-Century Classics Revisited (Winter, 1974), pp. 25–33
+*[Barnish, S. J. B.](https://drive.google.com/open?id=17bwf_ZTtXiyAWZwgPrc6W_7xRPwEvP_j) "The Transformation of Classical Cities and the Pirenne Debate."  Journal of Roman Archaeology 2 (1989):  385-400
 
 
 **Week 15**
 
-Read Mitchell, Stephen. A history of the later Roman Empire, AD 284–641: The transformation of the ancient world. (Oxford: Blackwell, 2007), 465–492
+*Mitchell, Stephen. A history of the later Roman Empire, AD 284–641: The transformation of the ancient world. (Oxford: Blackwell, 2007), 465–492
 
