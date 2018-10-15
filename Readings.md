@@ -1,7 +1,7 @@
 The non-textbook readings fro for each week will be linked to here. You'll need your Fordham privileges to access them
 
 **Week 1:**
-optional, but strongly recommended, the first few pages of: Ward-Perkins, Bryan. 2006. _The Fall of Rome and the end of civilization._ (Oxford: Oxford University Press.)
+optional, but strongly recommended, the first few pages of: Ward-Perkins, Bryan. 2006. _The Fall of Rome and the end of civilization_. (Oxford: Oxford University Press.)
 
 **Week 2**
 
@@ -11,11 +11,11 @@ optional, but strongly recommended, the first few pages of: Ward-Perkins, Bryan.
 * Bring to class photocopies of a map from each of these 2 books.
 * Experiment with Carto and google sheets
 
-**Week 6**
+**Week 7**
 * [Harries, Jill](https://drive.google.com/open?id=1x3RFQ2JM5-KUctWykpJhkpirY2gRahrB), "Christianity and the city in Late Roman Gaul." in Rich ed. The City in Late Antiquity (London : Routledge, 1992), 77-98.
 * [Kulikowski, Michael](https://drive.google.com/file/d/1xEa_htbpV0SW9wHDJXFqA8_v7AIr9mCq/view?usp=sharing). "Archaeological and Historical Categories of Evidence in the Transition from the Ancient World to the Middle Ages," in Paradigms and Methods in Early Medieval Studies, ed. Celia Chazelle and Felice Lifshitz (New York: Palgrave Macmillan, 2007), pp. 171–184
 
-**week 7**
+**Week 8**
  
 
 [Brunner, Karl](https://drive.google.com/open?id=17VhkMQQoJ7C2R0jPdTSQFrcqEY8dbZuI).  "Continuity and Discontinuity of Roman Agricultural Knowledge in the Early Middle Ages."  In Del Sweeney, ed., Agriculture in the Middle Ages - Technology, Practice, and Representation (Philadelphia:  University of Pennsylvania Press, 1995), 21-40.  			
