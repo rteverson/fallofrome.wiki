@@ -26,7 +26,7 @@ optional, but strongly recommended, the first few pages of: Ward-Perkins, Bryan.
 		
 
 	
-* Brown, Peter.  The world of Late Antiquity AD 150–750. (Library of World Civilizations. London: Thames and Hudson, 1971), 115–135.
+* [Brown, Peter.](https://drive.google.com/open?id=19lsOAlzWmx05HcSKumb6mPz95LaEovYa)  The world of Late Antiquity AD 150–750. (Library of World Civilizations. London: Thames and Hudson, 1971), 115–135.
 * [Brown, Peter.](https://drive.google.com/open?id=19fs9yKJ8b0rB3kBZVt3wWgtuiu0gS8dr) “Relics and Social Status in the Age of Gregory of Tours,” in idem. Society and the Holy in Late Antiquity (Berkeley: University of California Press, 1982) 222–251.
 
 * _Optional but great_ [Brown, Peter.](https://drive.google.com/open?id=17ueEL7aGkCrlbBRGupQ4N---48cYmBI4) "introduction" in idem. Society and the Holy in Late Antiquity (Berkeley: University of California Press, 1982) 3–21
