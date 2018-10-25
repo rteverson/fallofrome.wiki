@@ -1,4 +1,23 @@
-## How to organize your csv data collections
+## How to organize your files in this repository
+
+* __File types__\
+We're a csv or bust shop for the data. If you see .xls, .numbers, .txt, the center cannot hold.
+* __Naming__
+    * Please call your csv files:
+        * NameTopicWorking
+        * NameTopicClean\
+It's up to you if you need a working and an import-ready clean file, or just one file.
+    * Please call your working branch by a shortened version of your topic, e.g
+        * battles
+        * sculpture
+        * inscriptions
+
+* __Repository organization__
+    * It's time to clean up the repository. Decide which branch you will work in if a suitable one already exists, if not, create one. Please delete any branches you have created so far, we no longer need them. I have removed all extraneous files from master, so new branches will be clean. 
+    * As you work, think of your topic-name branch as your final draft. Once your final draft is complete, you can pull-request the final draft of your data into master. This will be the 'published' version, exported into Carto where it will form part of our final project as a class
+    * In order to make changes to your ongoing final draft, you may want to make one or more branches off your topic branch, for example 'Churchbuilding'---> 'Churchbuildingworking' ----> 'Churchbuildingworkingnewtry
+
+## How to organize your csv data columns
 [(Shawn Hill's talk slides on this)](https://docs.google.com/presentation/d/1COLhUwmg57cayIbF__4e5RfH5JhtJNlbxIyOKIoRKv6Q/edit?usp=sharing)
 
 We will use a common 'core' set of columns for all our data, which will be the same across all your projects. Alongside those, you will each use the topic-specific headings you have come up with.
