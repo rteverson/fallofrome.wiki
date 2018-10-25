@@ -1,14 +1,14 @@
 ## How to organize your csv data collections\
-[(Shawn Hill's talk slides on this)](https://docs.google.com/presentation/d/1COLhUwmg57cayIbF__4e5RfH5JhtJNlbxIyOKIoRKv6Q/edit?usp=sharing)\
+[(Shawn Hill's talk slides on this)](https://docs.google.com/presentation/d/1COLhUwmg57cayIbF__4e5RfH5JhtJNlbxIyOKIoRKv6Q/edit?usp=sharing)
 
-We will use a common 'core' set of columns for all our data, which will be the same across all your projects. Alongside those, you will each use the topic-specific headings you have come up with.\
+We will use a common 'core' set of columns for all our data, which will be the same across all your projects. Alongside those, you will each use the topic-specific headings you have come up with.
 
-A commented csv file is available here. What follows is a list of the core columns, and notes explaining their use.\
+A commented csv file is available here. What follows is a list of the core columns, and notes explaining their use.
 
 * __NameModern__\
-Either the commonly-known name/title in English, or, if not previously named, the name you assign\
+Either the commonly-known name/title in English, or, if not previously named, the name you assign
 * __NameAncient__\
-If not known, null if known, name in antiquity\
+If not known, null if known, name in antiquity
 * __LocationAncient1__
 * __LocationAncient2__
 * __LocationAncient3__
