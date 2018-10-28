@@ -42,7 +42,7 @@ optional, but strongly recommended, the first few pages of: Ward-Perkins, Bryan.
 
 * [Kim Bowes](https://drive.google.com/open?id=16zwuDrj78muf04OpIFAU71y0c5AlQo3n), “Ivory Lists: Consular diptychs, Christiana appropriation and polemics of time in Late Antiquity” Art History 24.3 (June 2001):338--357
 
-* Leader-Newby, Ruth E, Introduction in, Silver and society in Late Antiquity: Functions and meanings of silver plate in the fourth to seventh centuries. (Aldershot, UK: Ashgate, 2004), 1–10 
+* [Leader-Newby, Ruth E](https://drive.google.com/file/d/19tj_l3r-YaEEyjL1Rg4KKXurPGvUcSd_/view?usp=sharing), Introduction in, Silver and society in Late Antiquity: Functions and meanings of silver plate in the fourth to seventh centuries. (Aldershot, UK: Ashgate, 2004), 1–10 
 
 **Week 12**
 
