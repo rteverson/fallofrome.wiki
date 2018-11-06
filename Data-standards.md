@@ -1,4 +1,4 @@
-[test](https://rteverson.carto.com/builder/57fdf10b-a26b-4cd6-bf76-a87df043a0f9/embed)## How to organize your files in this repository
+## How to organize your files in this repository
 
 * __File types__\
 We're a csv or bust shop for the data. If you see .xls, .numbers, .txt, the center cannot hold.
