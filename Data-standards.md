@@ -66,9 +66,6 @@ lowest likely date
 highest likely date
 * __DateDecision__\
 A 4-digit year from a plausible point in this range. You can either calculate this as the mathematical mean, or cheat the number if that is more accurate.
-
-* __...subject-specific columns go here...__
-
 * __Notes1__\
 Any notes on the above, eg on the dating decision, or how the location can be argued for
 * __Notes2__\
@@ -79,4 +76,4 @@ Any notes on the above, eg on the dating decision, or how the location can be ar
 Scholarly source where you found the information here
 * __Citation2__\
 Scholarly source where you found the information here
-
+* __...subject-specific columns go here...__
