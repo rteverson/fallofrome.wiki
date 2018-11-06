@@ -65,7 +65,7 @@ lowest likely date
 * __DateHigh__\
 highest likely date
 * __DateDecision__\
-a plausible point in this range. You can either calculate this as the mathematical mean, or cheat the number if that is more accurate.
+A 4-digit year from a plausible point in this range. You can either calculate this as the mathematical mean, or cheat the number if that is more accurate.
 
 * __...subject-specific columns go here...__
 
