@@ -46,7 +46,7 @@ optional, but strongly recommended, the first few pages of: Ward-Perkins, Bryan.
 
 **Week 12**
 
-* Elsner, Jaś, “Late Antique art: The problem of the concept and the cumulative aesthetic.” in Approaching Late Antiquity: The transformation from early to late empire. Edited by Simon Swain and Mark Edwards (Oxford: Oxford Univ. Press, 2004), 271–309.
+* [Elsner, Jaś](https://drive.google.com/file/d/0Bx44TMefPe7AUG5HbFU4NndhRHhxRHlDc2tNT0pkQXlOa2tR/view?usp=sharing), “Late Antique art: The problem of the concept and the cumulative aesthetic.” in Approaching Late Antiquity: The transformation from early to late empire. Edited by Simon Swain and Mark Edwards (Oxford: Oxford Univ. Press, 2004), 271–309.
 
 
 **Week 13**
