@@ -51,7 +51,7 @@ optional, but strongly recommended, the first few pages of: Ward-Perkins, Bryan.
 
 **Week 13**
 
-* Arthur, Paul. 2007. “Form, function and technology in pottery production from Late Antiquity to the early Middle Ages,” in Technology in transition, A.D. 300–650. Edited by Luke Lavan, Enrico Zanini, and Alexander Sarantis  (Late Antique Archaeology 4. Leiden, The Netherlands: Brill.) 159–186.
+* [Arthur, Paul.](https://drive.google.com/file/d/0Bx44TMefPe7AVVpvYnRCQ2trUzk0eWVqd3p2S2U0SllLMXhz/view?usp=sharing) 2007. “Form, function and technology in pottery production from Late Antiquity to the early Middle Ages,” in Technology in transition, A.D. 300–650. Edited by Luke Lavan, Enrico Zanini, and Alexander Sarantis  (Late Antique Archaeology 4. Leiden, The Netherlands: Brill.) 159–186.
 
 
 **Week 14**
