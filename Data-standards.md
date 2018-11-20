@@ -18,7 +18,7 @@ It's up to you if you need a working and an import-ready clean file, or just one
     * In order to make changes to your ongoing final draft, you may want to make one or more branches off your topic branch, for example 'Churchbuilding'---> 'Churchbuildingworking' ----> 'Churchbuildingworkingnewtry
 
 ## How to organize your csv data columns
-[(Shawn Hill's talk slides on this)](https://docs.google.com/presentation/d/1COLhUwmg57cayIbF__4e5RfH5JhtJNlbxIyOKIoRKv6Q/edit?usp=sharing)
+[(Shawn Hill's talk slides on this)](https://docs.google.com/presentation/d/1COLhUwmg57cayIbF_4e5RfH5JhtJNlbxIyOKIoRKv6Q/edit?usp=sharing)
 
 We will use a common 'core' set of columns for all our data, which will be the same across all your projects. Alongside those, you will each use the topic-specific headings you have come up with.
 
