@@ -5,4 +5,4 @@
 * [Olivia Map](https://fordham.carto.com/u/oliviaherrera/builder/3b7a36f2-1bb9-4e4c-9a77-240d02c27824/embed)* [Ariella Map](https://fordham.carto.com/u/aibroci/builder/a749eeda-aa0a-419d-8ac6-8fba7d405bfe/embed)
 * [Phoebe Ellman](https://fordham.carto.com/u/pellman1/builder/aca4fa9c-eda6-4ea4-adf4-521860bb0b1b/embed)
 * [Sabrina Map] (https://fordham.carto.com/u/swhite35/builder/cdc1e486-7ef2-426b-86c6-ba0486fd3acb/embed)
-* [Katrina Map] (https://karutunyan.carto.com/builder/fd3307d6-5c0e-478f-b18a-c87e306d6c1c/embed)
+* [Julia Boron] (https://jboron.carto.com/builder/72c3c04c-1c9f-40a0-a74e-60f654a873aa/embed) *
