@@ -8,3 +8,4 @@
 * [Julia Boron] (https://jboron.carto.com/builder/72c3c04c-1c9f-40a0-a74e-60f654a873aa/embed) 
 * [Rebecca Map](https://rslaman.carto.com/builder/0cecda73-a57b-423d-b1a2-320f2760bf97/embed)
 * [Joshua Anthony] https://janthony8.carto.com/builder/8985db07-0eec-47aa-8dac-61781f9ec44f/embed
+[Katrina Map](* [Katrina Map] (https://karutunyan.carto.com/builder/fd3307d6-5c0e-478f-b18a-c87e306d6c1c/embed))
