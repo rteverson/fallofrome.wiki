@@ -27,7 +27,7 @@ A commented csv file is available here. What follows is a list of the core colum
 * __NameModern__\
 Either the commonly-known name/title in English, or, if not previously named, the name you assign
 * __NameAncient__\
-If not known, null if known, name in antiquity
+If not known, null; if known, name in antiquity
 * __LocationAncient1__
 * __LocationAncient2__
 * __LocationAncient3__
