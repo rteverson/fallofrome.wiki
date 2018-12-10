@@ -13,7 +13,7 @@ Note the ``width="100%" height="520"``. By altering those numbers you can change
 
 ### Images
 
-1. Upload your image to omeka. If you click on "items --> add new item" you'll see something like this: ![item page](https://drive.google.com/open?id=1If4gB3Bz_0Q-CdCKaGubifM6EGQJ_L__)
+1. Upload your image to omeka. If you click on "items --> add new item" you'll see something like this: ![item page](https://drive.google.com/open?id=1Ig2KQCkIV6u4p53JWqGvflBYq-tXTCF_)
 
 
 
