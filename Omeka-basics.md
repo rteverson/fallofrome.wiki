@@ -45,7 +45,7 @@ Exhibitions are Omeka's way of arranging text and images.
 
 ![Add and exhibit page](https://raw.githubusercontent.com/rteverson/fallofrome/workingfiles/zibit.png?token=Af1ReNN_MhkTLGLc7fzzsg6uXcLGhlkdks5cFu8_wA%3D%3D)
 
-3. You're welcome to experiment with the options here. The minimum fields to fill in are title, slug (customizes the last part of your exhibit's url, and credits.
+3. You're welcome to experiment with the options here. The minimum fields to fill in are title, slug (customizes the last part of your exhibit's url), and credits.
 
 4. To create a page, click "add page." There are several standard formats. "File with text" allows you to combine text and images.
 
@@ -57,6 +57,8 @@ You can add more than one image, and more than one content block, to each page. 
 
 ### Maps.
 
-To insert you map into the text block of an exhibition page in omeka, paste the url carto generates for you into a text window **only after** clicking on the < > button in the small tool bar just above where you type your text. 
+To insert your map into the text block of an exhibition page in omeka, paste the url carto generates for you into a text window **only after** clicking on the < > button in the small tool bar just above where you type your text. 
 
 This tells omeka that you want the carto url to be read as html, and not treated as formatted text.
+
+Note the ``width="100%" height="520"``. By altering those numbers you can change the shape of the map window. There are two kinds of measurements. 100%, is a relative measurement, 520 is in absolute number of pixels. I would recommend experimenting with something like  ``width="100%" height="740"``
