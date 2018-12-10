@@ -25,7 +25,7 @@ Note the ``width="100%" height="520"``. By altering those numbers you can change
 
 If you copy and paste the all of the text in the url bar, you'll have something like this:
 
-``https://raw.githubusercontent.com/rteverson/fallofrome/workingfiles/image.png?token=Af1ReC5yEgq7LRKP4GhbHGFARINVU49Aks5cFunzwA%3D%3D``
+``https://fallofancientrome.ace.fordham.edu/files/original/34aea28e18e7d3236a3ae34bac26a003.jpg``
 
 5. With this, you can insert that image into any html document, with the following html. Replace the url I've used with your one:
 
