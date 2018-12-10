@@ -7,7 +7,7 @@ You have a simple page under your name. It uses basic html. You can find a prime
 ### Map
 To insert your map, have carto generate the ''Embed it'' html. It will look something like this:
 
-    ``<iframe width="100%" height="520" frameborder="0" src="https://rteverson.carto.com/builder/f9720c92-398a-4f64-8be6-3e6992fadd3e/embed" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>``
+``<iframe width="100%" height="520" frameborder="0" src="https://rteverson.carto.com/builder/f9720c92-398a-4f64-8be6-3e6992fadd3e/embed" allowfullscreen webkitallowfullscreen mozallowfullscreen oallowfullscreen msallowfullscreen></iframe>``
 
 Note the ``width="100%" height="520"``. By altering those numbers you can change the shape of the map window. There are two kinds of measurements. 100%, is a relative measurement, 520 is in absolute number of pixels. I would recommend experimenting with something like  ``width="100%" height="740"``
 
